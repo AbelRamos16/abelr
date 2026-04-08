@@ -1,0 +1,129 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EA574D69-BFBD-F278-96E9-4F8A9D9A7E7C" name="Pago">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>6C4B9A71-0901-7710-0885-F32108F21CC9</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idPago" id="E36D44EE-8AA6-5B83-5C1B-58341A066314">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Identificador único del pago. Es la clave primaria de la tabla.]]></comment>
+<generatorID>F499E436-138E-3C18-50AD-5A163032D9E3</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="monto" id="9A309463-B042-276A-E8FA-2917D643C508">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Monto del pago realizado por el usuario.]]></comment>
+<generatorID>26C946AD-6514-B5C7-F612-65C455EBA84F</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT021</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaPago" id="5B5E5589-ED64-E2D2-915F-37EF94F4C56F">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Fecha y hora en que se procesó el pago.]]></comment>
+<generatorID>1B11CD87-BBAF-A8E8-12ED-B1C45D27B0F7</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="metodoPago" id="8044FBBF-2198-BEB6-C581-799997F6AF32">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Método de pago utilizado, como tarjeta de crédito, PayPal, etc.]]></comment>
+<generatorID>479D2081-D22F-24C5-1F6F-13CE4EC8873D</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="Paypal" description=""/>
+<valueDef value="Tarjeta de Crédito" description=""/>
+</listOfValues>
+<defaultValue>Tarjeta de Crédito</defaultValue>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="resultado" id="76ABD07C-87CF-A83A-ECF8-7B9591EB6BB6">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Resultado del pago, que puede ser Aprobado o Fallido.]]></comment>
+<generatorID>C889962A-A2C4-A5B4-F1CC-FFAD327525BA</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="Aprobado" description=""/>
+<valueDef value="Fallido" description=""/>
+</listOfValues>
+<defaultValue>Aprobado</defaultValue>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Usuario_idUusario" id="21ABCFA4-C715-AA9D-418B-CCA6522DEFF8">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Clave primaria única que identifica al usuario.]]></comment>
+<generatorID>CF027065-6912-CFAD-716D-31450279CA25</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8A402269-288E-FD12-3EE1-CCB39EEDCD45" referredColumn="C7880D17-4A3C-1C8C-D302-15E7B0592330"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9422497F-05CE-A58F-168B-DE930C035C85" name="Pago_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>C752256A-CDF8-46CF-D805-DEABEBE7879E</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E36D44EE-8AA6-5B83-5C1B-58341A066314"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="891FA869-F285-964D-4003-204FD3DCC668" name="Pago_Usuario_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>19EFA566-C044-3A20-CD8E-FACE9FC7F090</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="21ABCFA4-C715-AA9D-418B-CCA6522DEFF8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

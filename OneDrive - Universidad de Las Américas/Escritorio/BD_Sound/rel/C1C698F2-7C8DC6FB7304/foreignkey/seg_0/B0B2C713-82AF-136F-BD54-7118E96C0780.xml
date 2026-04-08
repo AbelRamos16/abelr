@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B0B2C713-82AF-136F-BD54-7118E96C0780" containerWithKeyObject="20F50A18-91F3-7227-A245-77FD472E2F4A" localFKIndex="92EB58BD-0104-29D7-56E3-4AADF7A70422" name="Tiene_Genero_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>D3A47E0D-9248-ECD2-6532-3F23B2638C44</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<referredTableLongName>Genero</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B9A40A7D-C562-81A4-9CF3-CD28008380D4</referredTableID>
+<keyObject>B11FD088-BB34-B87A-8B33-F777652359D3</keyObject>
+<referredKeyID>B11FD088-BB34-B87A-8B33-F777652359D3</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Genero_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

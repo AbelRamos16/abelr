@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="87E15125-CA22-3782-E8B5-449A1A0B1D70" name="Reproduccion">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:57:38 UTC</createdTime>
+<comment><![CDATA[Registra la actividad de los usuarios al reproducir canciones. Cada reproducción almacena datos como el tiempo de escucha y el país de origen del usuario.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idReproduccion" id="97EFC30F-C682-9C92-4E97-6EC310B07D37">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:58:23 UTC</createdTime>
+<comment><![CDATA[Identificador único de la reproducción. Es la clave primaria de la tabla.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha" id="FFB64F40-AED9-39E6-3B43-A1554EA930AE">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:58:49 UTC</createdTime>
+<comment><![CDATA[Fecha y hora en que se realizó la reproducción.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tiempoEscuchado" id="B444D13E-670E-BA3B-EDFA-3411F4C55046">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:00:07 UTC</createdTime>
+<comment><![CDATA[Tiempo en segundos que el usuario escuchó de la canción.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="paisOrigen" id="08F5136A-1449-CE66-A0F8-52763A5D32B1">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:01:11 UTC</createdTime>
+<comment><![CDATA[País de origen del usuario que realizó la reproducción.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idUusario" id="D222BE8D-03A8-69E4-D03C-D28F303FD2F7">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:18:43 UTC</createdTime>
+<comment><![CDATA[Clave primaria única que identifica al usuario.]]></comment>
+<generatorID>70102498-8E7A-A4C9-E6CD-9056EB157616</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<referedAttribute>3D555216-6CE9-9D63-EAF0-80C85D44AB3A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idCancion" id="56969C92-E56A-E0A1-73C2-E22F90FB1142">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:19:12 UTC</createdTime>
+<comment><![CDATA[Identificador único de la canción. Es la clave primaria de la tabla.]]></comment>
+<generatorID>C0381499-37F0-9428-579D-98823BC077F8</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<referedAttribute>3D7FEC59-412E-8937-6EC7-8F73A85BA208</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F0FD4C10-4491-AA02-40DD-7728C47B5F12" name="Reproduccion PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:58:44 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>97EFC30F-C682-9C92-4E97-6EC310B07D37</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

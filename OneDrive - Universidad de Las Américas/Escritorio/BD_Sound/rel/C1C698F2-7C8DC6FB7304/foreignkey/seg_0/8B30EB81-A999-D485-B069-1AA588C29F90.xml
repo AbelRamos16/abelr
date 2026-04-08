@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8B30EB81-A999-D485-B069-1AA588C29F90" containerWithKeyObject="BD6ACD9D-5E55-8C5B-9DDF-44A49BCA8807" localFKIndex="55C62211-0C77-7124-97F4-64D2DE18D366" name="Contener_Playlist_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>1CBF8E60-7FCC-6CF2-9398-03FC47554FB4</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<referredTableLongName>Playlist</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E4251960-801E-C9C1-B994-4388B908C805</referredTableID>
+<keyObject>1F74D420-F312-6A96-271A-1F6AA917A174</keyObject>
+<referredKeyID>1F74D420-F312-6A96-271A-1F6AA917A174</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idPlaylist</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

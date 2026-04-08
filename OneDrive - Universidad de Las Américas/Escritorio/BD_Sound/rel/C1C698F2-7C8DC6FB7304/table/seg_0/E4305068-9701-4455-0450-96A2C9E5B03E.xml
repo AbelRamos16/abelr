@@ -1,0 +1,156 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E4305068-9701-4455-0450-96A2C9E5B03E" name="Usuario">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Tabla que almacena la información del usuario, incluyendo datos de acceso y sus suscripciones.]]></comment>
+<generatorID>FA2D0EC9-1773-4955-FDAF-D5AC3E237830</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idUusario" id="C7880D17-4A3C-1C8C-D302-15E7B0592330">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Clave primaria única que identifica al usuario.]]></comment>
+<generatorID>3D555216-6CE9-9D63-EAF0-80C85D44AB3A</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="primerNombre" id="CB788298-8E5E-9786-CFA5-E20030F30E2A">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Primer nombre del usuario.]]></comment>
+<generatorID>ADC2F6BE-4C2C-5864-7D8B-34857AC3F2ED</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>35 CHAR</dataTypeSize>
+<ownDataTypeParameters>35 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="primerApellido" id="EDC7AE3D-3452-5444-4D34-A84BD19A0CB7">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Primer apellido del usuario.]]></comment>
+<generatorID>593F687A-3CC0-A887-5D55-61496A63E969</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>35 CHAR</dataTypeSize>
+<ownDataTypeParameters>35 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="7831CF02-0930-729B-8A93-D064D40AA086">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Correo electrónico del usuario, único en la base de datos.]]></comment>
+<generatorID>31CC4970-262A-8051-88AA-A0C3415C8240</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="password" id="4DAF55FA-1EC1-6C86-31C5-D75C943BA390">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Contraseña única del usuario dentro de la base de datos]]></comment>
+<generatorID>194C2573-0680-E33F-A8A9-7942D5EDFF88</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>35 CHAR</dataTypeSize>
+<ownDataTypeParameters>35 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pais" id="AB3443E7-97EC-AF8B-9899-6A33A736AE74">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[País de residencia único]]></comment>
+<generatorID>B6807BDE-6AC6-2D82-B463-167A00B8E709</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>35 CHAR</dataTypeSize>
+<ownDataTypeParameters>35 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaRegistro" id="44920CA6-C055-3052-2551-94E3DAEFC96E">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Se especifíca la fecha exacta que ingresó dentro de la plataforma]]></comment>
+<generatorID>376D3F44-6CC9-AA2F-E0AE-1F9AEBB16C95</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipoSuscripcion" id="D3D8C440-4D33-E748-1772-FC331B807F48">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Se especifíca si el usuario tiene la suscripción Free o Premium]]></comment>
+<generatorID>FC62AD28-FC1E-A000-116B-D24BA774E1AB</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="Free" description="Suscripción Normal"/>
+<valueDef value="Premium" description="Suscripción Premium"/>
+</listOfValues>
+<defaultValue>Free</defaultValue>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estadoCuenta" id="ED41EF67-3E1A-2C33-8519-9ACC4551E0B2">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Estado de la cuenta del usuario (activo, cancelado, vencido).]]></comment>
+<generatorID>486B80DD-0202-8770-A285-FD88ED41AC77</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="Activo" description="Estado de cuenta activo"/>
+<valueDef value="Cancelado" description="Estado de cuenta cancelado"/>
+<valueDef value="Vencido" description="Estado de  cuenta vencido"/>
+</listOfValues>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D4A23DB5-272E-0344-3105-628948717438" name="Usuario_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>29E5F8FA-3538-EF54-5C4B-F904F14B6DE6</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C7880D17-4A3C-1C8C-D302-15E7B0592330"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

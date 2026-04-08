@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="84BDA3D7-9EE0-B761-B18F-A60FC557F7F1">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 20:19:29 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

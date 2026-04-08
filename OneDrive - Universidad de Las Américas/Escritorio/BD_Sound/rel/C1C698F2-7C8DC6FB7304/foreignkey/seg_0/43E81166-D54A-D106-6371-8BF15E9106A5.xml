@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="43E81166-D54A-D106-6371-8BF15E9106A5" containerWithKeyObject="A730BA03-66D7-38E5-572A-21A9558F2014" localFKIndex="00ADFA06-CA98-CF5B-BD5F-FB69D1521B66" name="Like_Usuario_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>A5B07BED-3BAA-F6E6-CA5F-BA221D6C161B</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<referredTableLongName>Usuario</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E4305068-9701-4455-0450-96A2C9E5B03E</referredTableID>
+<keyObject>D4A23DB5-272E-0344-3105-628948717438</keyObject>
+<referredKeyID>D4A23DB5-272E-0344-3105-628948717438</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idUusario</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

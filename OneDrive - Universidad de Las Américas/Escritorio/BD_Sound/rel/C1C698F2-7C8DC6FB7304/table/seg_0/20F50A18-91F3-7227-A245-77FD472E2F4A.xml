@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="20F50A18-91F3-7227-A245-77FD472E2F4A" name="Tiene">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<ordsAlias>tiene</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Cancion_idCancion" id="E11C1C36-4075-2575-E97E-753C5231B49F">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EFCAC095-EDA3-111E-8AB6-40390CC78B9E" referredColumn="01FE7C1D-65B8-971E-6ADE-2D8AF5C9C3B8"/>
+</associations>
+</Column>
+<Column name="Genero_Genero_ID" id="D68075A0-A6B9-D150-9012-F31AE769F900">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B0B2C713-82AF-136F-BD54-7118E96C0780" referredColumn="5A368EC8-D2F1-7AB6-88F5-E5189E48E518"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3FF4ECD9-10A5-28D9-403E-155A3D529839" name="Tiene_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E11C1C36-4075-2575-E97E-753C5231B49F"/>
+<colUsage columnID="D68075A0-A6B9-D150-9012-F31AE769F900"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="12B7D762-1100-E8BC-550B-2C79D78999A6" name="Tiene_Cancion_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>D3A47E0D-9248-ECD2-6532-3F23B2638C44</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E11C1C36-4075-2575-E97E-753C5231B49F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="92EB58BD-0104-29D7-56E3-4AADF7A70422" name="Tiene_Genero_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>D3A47E0D-9248-ECD2-6532-3F23B2638C44</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D68075A0-A6B9-D150-9012-F31AE769F900"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

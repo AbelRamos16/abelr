@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="31C83DCF-2043-3CBA-10E2-F2BA720DFD5A" name="Album">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Contiene información sobre los álbumes publicados por los artistas, incluyendo el título y la fecha de lanzamiento. Cada álbum pertenece a un único artista.]]></comment>
+<generatorID>FBBD8F2B-7779-0631-0028-36317B2E8359</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idAlbum" id="5B84C48E-8181-4EC0-9980-8D95C1BE749C">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>AEAFAD39-092D-35C1-FC71-0E0A8D41F501</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="titulo" id="C8D7A28D-EB68-D874-5A6E-9027C8B22E15">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Título del álbum. Nombre con el que se conoce el álbum en el mercado.]]></comment>
+<generatorID>3E6783CF-399D-4C22-D2DD-2AE7ED7C4BD1</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaLanzamiento" id="405FE55C-C204-711C-B4E1-882B453BC8C6">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Fecha en la que se lanzó el álbum al público.]]></comment>
+<generatorID>A9DDE2D1-26A9-BB2B-9788-90D86D6E552F</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Artista_Artista_ID" id="7BEC1863-0209-7686-FB5B-441415ADBAA2">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8B1F284E-23D7-7623-5A96-1519FE85F72B" referredColumn="22A0D314-18DE-0676-BD82-7963372F4F66"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BF5501FD-967A-2187-60D3-53A66B19EC80" name="Album_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>83AE1969-2BE4-16E6-43B7-4B71A2F0A16D</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5B84C48E-8181-4EC0-9980-8D95C1BE749C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D2AB6880-967D-2B91-10E2-871053BD3013" name="Album_Artista_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>66056893-56CE-4718-33A4-CFB1458FDDC1</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7BEC1863-0209-7686-FB5B-441415ADBAA2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

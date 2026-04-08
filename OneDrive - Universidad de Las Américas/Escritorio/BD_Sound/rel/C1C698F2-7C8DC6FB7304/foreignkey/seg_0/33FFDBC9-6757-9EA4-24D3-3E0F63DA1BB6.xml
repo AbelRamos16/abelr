@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="33FFDBC9-6757-9EA4-24D3-3E0F63DA1BB6" containerWithKeyObject="170D13D5-27D0-C160-200B-3AC8F96665FA" localFKIndex="8484CC92-72E3-2024-905E-A4E0151689E0" name="Cancion_Album_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>3937AFDB-4398-7A56-2A33-5AEA007F36B2</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<referredTableLongName>Album</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>31C83DCF-2043-3CBA-10E2-F2BA720DFD5A</referredTableID>
+<keyObject>BF5501FD-967A-2187-60D3-53A66B19EC80</keyObject>
+<referredKeyID>BF5501FD-967A-2187-60D3-53A66B19EC80</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idAlbum</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

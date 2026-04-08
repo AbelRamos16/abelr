@@ -1,0 +1,126 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5A7DAA5F-38A9-3AD3-EB4D-323792143EF0" name="Playlist">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:04:43 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idPlaylist" id="3499DC58-CEDE-14E4-B522-904BD195E886">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:04:49 UTC</createdTime>
+<comment><![CDATA[Identificador único de la playlist. Es la clave primaria de la tabla.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="96159398-3A90-81A0-C8BB-3E8BC3474566">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:04:55 UTC</createdTime>
+<comment><![CDATA[Nombre de la playlist que el usuario ha creado.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion" id="66053EA6-F2EE-B50A-1842-F999EB5DA77A">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:06:18 UTC</createdTime>
+<comment><![CDATA[Descripción breve de la playlist, para informar al usuario sobre su contenido.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="publica" id="14756643-F401-5FF8-097A-120CE323D5A1">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:06:59 UTC</createdTime>
+<comment><![CDATA[Indica si la playlist es pública. Si es verdadero, la playlist es pública.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idUusario" id="02E9F3C1-289C-E34C-3628-EF952763FF7C">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:19:41 UTC</createdTime>
+<comment><![CDATA[Clave primaria única que identifica al usuario.]]></comment>
+<generatorID>B4691EC1-D654-FC43-67F2-008228C18098</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<referedAttribute>3D555216-6CE9-9D63-EAF0-80C85D44AB3A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipoVisibilidad" id="A16E9BFB-8526-092B-B0CD-530F2E1B5F64">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:43:12 UTC</createdTime>
+<comment><![CDATA[Muestra la visibilidad de la Playlist ya sea pública o privada]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="privada" description=""/>
+<valueDef value="publica" description=""/>
+</listOfValues>
+<defaultValue>publica</defaultValue>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="08C85905-42BE-FF07-DA9A-BA012D4B4631" name="Playlist PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:05:08 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3499DC58-CEDE-14E4-B522-904BD195E886</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

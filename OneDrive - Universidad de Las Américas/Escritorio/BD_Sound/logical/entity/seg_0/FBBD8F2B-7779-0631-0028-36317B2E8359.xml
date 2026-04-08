@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FBBD8F2B-7779-0631-0028-36317B2E8359" name="Album">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:44:47 UTC</createdTime>
+<comment><![CDATA[Contiene información sobre los álbumes publicados por los artistas, incluyendo el título y la fecha de lanzamiento. Cada álbum pertenece a un único artista.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idAlbum" id="AEAFAD39-092D-35C1-FC71-0E0A8D41F501">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:44:55 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="titulo" id="3E6783CF-399D-4C22-D2DD-2AE7ED7C4BD1">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:46:52 UTC</createdTime>
+<comment><![CDATA[Título del álbum. Nombre con el que se conoce el álbum en el mercado.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fechaLanzamiento" id="A9DDE2D1-26A9-BB2B-9788-90D86D6E552F">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:47:14 UTC</createdTime>
+<comment><![CDATA[Fecha en la que se lanzó el álbum al público.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="83AE1969-2BE4-16E6-43B7-4B71A2F0A16D" name="Album PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:45:15 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>AEAFAD39-092D-35C1-FC71-0E0A8D41F501</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

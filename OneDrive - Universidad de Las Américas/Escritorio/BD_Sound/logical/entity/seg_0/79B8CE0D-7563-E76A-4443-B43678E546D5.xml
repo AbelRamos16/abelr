@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="79B8CE0D-7563-E76A-4443-B43678E546D5" name="Artista">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:39:37 UTC</createdTime>
+<comment><![CDATA[Esta tabla almacena información relacionada con los artistas musicales, incluyendo su nombre artístico y su biografía. Cada artista está asociado a una discográfica.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idArtista" id="1EC910EB-5807-FFFE-C641-51D5B0D12C8F">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:39:56 UTC</createdTime>
+<comment><![CDATA[Identificador único del artista. Es la clave primaria de la tabla.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombreArtistico" id="AF61FAF8-7DF5-9853-C8EE-98BD5ABB5568">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:41:37 UTC</createdTime>
+<comment><![CDATA[Nombre artístico del artista. Representa cómo es conocido públicamente.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="biografia" id="73658EA9-DB8C-6E31-EE4B-4FC2D8792DD6">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 21:41:57 UTC</createdTime>
+<comment><![CDATA[Breve biografía del artista, proporcionando información sobre su carrera y logros.]]></comment>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

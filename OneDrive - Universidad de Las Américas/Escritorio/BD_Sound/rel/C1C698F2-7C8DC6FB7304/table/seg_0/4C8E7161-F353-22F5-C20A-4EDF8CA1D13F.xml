@@ -1,0 +1,130 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4C8E7161-F353-22F5-C20A-4EDF8CA1D13F" name="Reproduccion">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Registra la actividad de los usuarios al reproducir canciones. Cada reproducción almacena datos como el tiempo de escucha y el país de origen del usuario.]]></comment>
+<generatorID>87E15125-CA22-3782-E8B5-449A1A0B1D70</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idReproduccion" id="75272E1C-F8A4-E0E1-F1D4-16E8522A0EEA">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Identificador único de la reproducción. Es la clave primaria de la tabla.]]></comment>
+<generatorID>97EFC30F-C682-9C92-4E97-6EC310B07D37</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha" id="ADD46C4A-549D-25DB-FCA3-BA11EA543671">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Fecha y hora en que se realizó la reproducción.]]></comment>
+<generatorID>FFB64F40-AED9-39E6-3B43-A1554EA930AE</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tiempoEscuchado" id="73CAD84F-8782-5241-703C-99609114E084">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Tiempo en segundos que el usuario escuchó de la canción.]]></comment>
+<generatorID>B444D13E-670E-BA3B-EDFA-3411F4C55046</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="paisOrigen" id="A7C114AA-32D6-4F76-4AC0-F6206A98FCB6">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[País de origen del usuario que realizó la reproducción.]]></comment>
+<generatorID>08F5136A-1449-CE66-A0F8-52763A5D32B1</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Usuario_idUusario" id="7ADC3B40-6B29-ECF2-6768-CBD7203D2262">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Clave primaria única que identifica al usuario.]]></comment>
+<generatorID>D222BE8D-03A8-69E4-D03C-D28F303FD2F7</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D15DC995-A249-9452-6BAD-E831C41860DD" referredColumn="C7880D17-4A3C-1C8C-D302-15E7B0592330"/>
+</associations>
+</Column>
+<Column name="Cancion_idCancion" id="B026BB9C-EF3B-E1D4-6C0D-2C6454618EBD">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Identificador único de la canción. Es la clave primaria de la tabla.]]></comment>
+<generatorID>56969C92-E56A-E0A1-73C2-E22F90FB1142</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8C09F342-9618-1E46-E749-8B521E5CD45F" referredColumn="01FE7C1D-65B8-971E-6ADE-2D8AF5C9C3B8"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="266F9A4F-4956-27DA-AB02-9EF7C0A99CA8" name="Reproduccion_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>F0FD4C10-4491-AA02-40DD-7728C47B5F12</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="75272E1C-F8A4-E0E1-F1D4-16E8522A0EEA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="563AAC77-7529-8CED-852C-07F26D3E00EF" name="Reproduccion_Usuario_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>70102498-8E7A-A4C9-E6CD-9056EB157616</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7ADC3B40-6B29-ECF2-6768-CBD7203D2262"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4BC3C539-3144-0B95-2DE2-91246BCA337C" name="Reproduccion_Cancion_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>C0381499-37F0-9428-579D-98823BC077F8</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B026BB9C-EF3B-E1D4-6C0D-2C6454618EBD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

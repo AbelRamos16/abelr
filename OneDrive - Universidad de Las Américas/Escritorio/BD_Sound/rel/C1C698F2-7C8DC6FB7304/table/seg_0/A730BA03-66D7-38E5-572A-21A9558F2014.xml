@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A730BA03-66D7-38E5-572A-21A9558F2014" name="Like">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<ordsAlias>like</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Usuario_idUusario" id="1D92945C-7FCA-C6F9-3DCC-A92AA780D54A">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="43E81166-D54A-D106-6371-8BF15E9106A5" referredColumn="C7880D17-4A3C-1C8C-D302-15E7B0592330"/>
+</associations>
+</Column>
+<Column name="Cancion_idCancion" id="BE283876-3D94-9781-DA1A-4C8FE6B445B9">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F3767B08-75A5-02B4-3651-64450A3BD2FD" referredColumn="01FE7C1D-65B8-971E-6ADE-2D8AF5C9C3B8"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6F0FE420-941E-2476-8104-05AA9F7FB347" name="Like_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1D92945C-7FCA-C6F9-3DCC-A92AA780D54A"/>
+<colUsage columnID="BE283876-3D94-9781-DA1A-4C8FE6B445B9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="00ADFA06-CA98-CF5B-BD5F-FB69D1521B66" name="Like_Usuario_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>A5B07BED-3BAA-F6E6-CA5F-BA221D6C161B</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1D92945C-7FCA-C6F9-3DCC-A92AA780D54A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="89DED0BD-F274-B87F-75AC-66030111E6AA" name="Like_Cancion_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>A5B07BED-3BAA-F6E6-CA5F-BA221D6C161B</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BE283876-3D94-9781-DA1A-4C8FE6B445B9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

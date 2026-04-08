@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="800D2F77-DCA3-A8CF-ED81-31CCDC808896" mainViewID="44707EFA-AF6B-BDA9-F432-393A861F87BD">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 20:19:28 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

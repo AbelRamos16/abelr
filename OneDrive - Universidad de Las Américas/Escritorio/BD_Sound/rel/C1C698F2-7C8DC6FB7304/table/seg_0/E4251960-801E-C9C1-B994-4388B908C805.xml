@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E4251960-801E-C9C1-B994-4388B908C805" name="Playlist">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>5A7DAA5F-38A9-3AD3-EB4D-323792143EF0</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idPlaylist" id="24C6AC56-B488-9C36-05A1-16291E390475">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Identificador único de la playlist. Es la clave primaria de la tabla.]]></comment>
+<generatorID>3499DC58-CEDE-14E4-B522-904BD195E886</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="B0ACB91D-D43A-4E20-EB01-23A01D5A5B6F">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Nombre de la playlist que el usuario ha creado.]]></comment>
+<generatorID>96159398-3A90-81A0-C8BB-3E8BC3474566</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="187EC599-B004-1C0E-4E03-3CAB0ED5436C">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Descripción breve de la playlist, para informar al usuario sobre su contenido.]]></comment>
+<generatorID>66053EA6-F2EE-B50A-1842-F999EB5DA77A</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Usuario_idUusario" id="F16FB8A2-5DD4-2E7B-C9AA-0EA120D72293">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<comment><![CDATA[Clave primaria única que identifica al usuario.]]></comment>
+<generatorID>02E9F3C1-289C-E34C-3628-EF952763FF7C</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8B43A0EC-F1EE-268B-1F46-9E9445483FDA" referredColumn="C7880D17-4A3C-1C8C-D302-15E7B0592330"/>
+</associations>
+</Column>
+<Column name="tipoVisibilidad" id="1C45F55D-1DF0-3A70-F259-FAE7AC1FF6C4">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:45:08 UTC</createdTime>
+<comment><![CDATA[Muestra la visibilidad de la Playlist ya sea pública o privada]]></comment>
+<generatorID>A16E9BFB-8526-092B-B0CD-530F2E1B5F64</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="privada" description=""/>
+<valueDef value="publica" description=""/>
+</listOfValues>
+<defaultValue>publica</defaultValue>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1F74D420-F312-6A96-271A-1F6AA917A174" name="Playlist_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>08C85905-42BE-FF07-DA9A-BA012D4B4631</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="24C6AC56-B488-9C36-05A1-16291E390475"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E080998E-4397-77DC-44D6-F4E0741A2754" name="Playlist_Usuario_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:20:39 UTC</createdTime>
+<generatorID>B4691EC1-D654-FC43-67F2-008228C18098</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F16FB8A2-5DD4-2E7B-C9AA-0EA120D72293"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

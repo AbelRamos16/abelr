@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Reproducirv2" directorySegmentName="seg_0" id="C0381499-37F0-9428-579D-98823BC077F8">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-08 22:19:12 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<sourcePk>08FEF148-C90F-97C8-2D6E-DB04A385E35D</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E998C9AC-4013-40F5-A603-F81C1BFA1251</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>87E15125-CA22-3782-E8B5-449A1A0B1D70</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
