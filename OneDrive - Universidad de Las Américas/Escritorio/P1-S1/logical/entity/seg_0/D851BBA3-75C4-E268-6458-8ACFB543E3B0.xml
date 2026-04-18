@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D851BBA3-75C4-E268-6458-8ACFB543E3B0" name="VehiculoTransporte">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:22:04 UTC</createdTime>
+<generatorID>89883086-E58F-EE9B-DA0B-7D5E9698504D</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="capacidadPasajeros" id="1ED31892-263E-1532-C6BC-963D30DF84EE">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:22:04 UTC</createdTime>
+<comment><![CDATA[indica cuántas personas pueden entrar, sin contar al conductor que es el empleado.]]></comment>
+<generatorID>BF2D4695-4849-F8A9-5C47-D17804879ED5</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idVehiculo" id="743D91A9-E755-AEF6-BBC9-83D03D3B2A8E">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:22:04 UTC</createdTime>
+<comment><![CDATA[Matrícula única del vehículo]]></comment>
+<generatorID>19CC4DC1-DAEC-2B62-050D-FF8980AE89A9</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<referedAttribute>C72A980C-DB24-1F9F-5D0D-92123DD57F6E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9946B6EC-2D1C-9A9A-826E-E3320571077B" name="VehiculoTransporte PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:22:04 UTC</createdTime>
+<generatorID>F2E9F2FE-7F36-EA19-3D59-5B419A4E4467</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<pk>true</pk>
+</identifier>
+</identifiers>
+</Entity>

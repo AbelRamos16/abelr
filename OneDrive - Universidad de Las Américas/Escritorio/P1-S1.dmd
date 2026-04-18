@@ -1,0 +1,12 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="P1-S1" id="45CD2337-4A04-747C-179A-5F5D12272873" version="3.5">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 17:12:22 UTC</createdTime>
+<comment><![CDATA[Sistema de Gestión de GPS dentro de la Empresa Transportista
+Registro de Empleados, Vehículos y GPS
+
+(C) Derechos Reservados AR, JP, EZ Abril 2026]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>45CD2337-4A04-747C-179A-5F5D12272873</designId>
+</OSDM_Design>

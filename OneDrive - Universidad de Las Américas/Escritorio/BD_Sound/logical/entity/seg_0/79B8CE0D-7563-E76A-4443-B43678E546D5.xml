@@ -58,5 +58,19 @@
 <dataTypeSize>50 CHAR</dataTypeSize>
 <ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="idDiscografica" id="D1324ECA-8D7A-85D9-E1EB-2F70A963992D">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:35:30 UTC</createdTime>
+<generatorID>872C1FB0-8802-7CA1-2355-276863E0D53B</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<engineerTo>
+<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
+</engineerTo>
+<referedAttribute>5AD19178-1AD6-9E24-AFA2-36D3DFB4C618</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 </Entity>

@@ -61,6 +61,21 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 <isSurrogateColumn>true</isSurrogateColumn>
 </Column>
+<Column name="Discografica_idDiscografica" id="4ADF203A-80E3-3C57-DCF1-EF1F077BA682">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<generatorID>D1324ECA-8D7A-85D9-E1EB-2F70A963992D</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="30EAFD13-DC88-79D0-16C8-202E629497C7" referredColumn="F00B2DDA-6668-05E7-8E04-DBA26C283189"/>
+</associations>
+</Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
 <ind_PK_UK id="0950DC50-0D6E-9E72-61D2-56F168497753" name="Artista_PK">
@@ -71,6 +86,17 @@
 <indexState>Primary Constraint</indexState>
 <indexColumnUsage>
 <colUsage columnID="22A0D314-18DE-0676-BD82-7963372F4F66"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="57C26442-303E-1059-B8B7-1FD20927606D" name="Artista_Discografica_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<generatorID>872C1FB0-8802-7CA1-2355-276863E0D53B</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4ADF203A-80E3-3C57-DCF1-EF1F077BA682"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="89883086-E58F-EE9B-DA0B-7D5E9698504D" name="VehiculoTransporte">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:03:37 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<ordsAlias>table_7</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="capacidadPasajeros" id="BF2D4695-4849-F8A9-5C47-D17804879ED5">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:12:56 UTC</createdTime>
+<comment><![CDATA[indica cuántas personas pueden entrar, sin contar al conductor que es el empleado.]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Vehiculo_idVehiculo" id="8560CB37-F391-774D-E6E1-84D19082628B">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:19:34 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="50F9CDAC-A850-DBED-2FA6-F1F791D422B1" referredColumn="5132E0B3-0B0D-D3F5-C457-F3AC7B9E55E1"/>
+</associations>
+</Column>
+<Column name="idVehiculo" id="2855B490-CF91-1968-5C4A-D9203648A44E">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:25:27 UTC</createdTime>
+<comment><![CDATA[Matrícula única del vehículo]]></comment>
+<generatorID>743D91A9-E755-AEF6-BBC9-83D03D3B2A8E</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F2E9F2FE-7F36-EA19-3D59-5B419A4E4467" name="VehiculoTransporte_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:20:06 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="FBB95E38-CBDA-5290-4B30-C1B6D9894310" name="VehiculoTransporte__IDX">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:25:27 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>19CC4DC1-DAEC-2B62-050D-FF8980AE89A9</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="8560CB37-F391-774D-E6E1-84D19082628B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1179EC17-8FE5-2B69-6674-F0AB6F4D9490" name="VehiculoTransporte_Vehiculo_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:19:34 UTC</createdTime>
+<generatorID>EAD38839-A43C-B5D1-A23C-A82DBF9FA4EC</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8560CB37-F391-774D-E6E1-84D19082628B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

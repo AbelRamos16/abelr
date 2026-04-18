@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="VehiculoTransporte_Vehiculo_FK" directorySegmentName="seg_0" id="19CC4DC1-DAEC-2B62-050D-FF8980AE89A9">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:22:04 UTC</createdTime>
+<generatorID>50F9CDAC-A850-DBED-2FA6-F1F791D422B1</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<sourcePk>EAD38839-A43C-B5D1-A23C-A82DBF9FA4EC</sourcePk>
+<arc>1048F1D3-F9E7-FE00-DE3A-68C453DE6B06</arc>
+<dominantRole>9694B57C-7E88-DF65-D64A-365A4E49423A</dominantRole>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9694B57C-7E88-DF65-D64A-365A4E49423A</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>D851BBA3-75C4-E268-6458-8ACFB543E3B0</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

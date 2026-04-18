@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D0EFBF21-A7A9-3401-DA7B-6A3DBB831EDD" name="Discografica">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<generatorID>8F0E23CB-BB69-1ECE-2DDB-39B282C21A34</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idDiscografica" id="F00B2DDA-6668-05E7-8E04-DBA26C283189">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<generatorID>5AD19178-1AD6-9E24-AFA2-36D3DFB4C618</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombreDiscografica" id="D3C76016-5E79-9C9C-519F-22C2A0FC6108">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<comment><![CDATA[Especifíca el nombre de la discográfica]]></comment>
+<generatorID>532CA104-1F8C-75ED-4617-96FA64702206</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pais" id="92BEFB35-E276-89F0-B4DD-4D189FD4F4ED">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<comment><![CDATA[Especifíca el país de la discográfica]]></comment>
+<generatorID>977C463C-661F-7CFD-F019-90778346C2C2</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaFundacion" id="50071338-05F4-10AC-B163-70CE5B232792">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<comment><![CDATA[Especifíca la fecha de fundación de la discográfica]]></comment>
+<generatorID>0688DB55-8742-AAA7-64E7-78BC0EFD8AB2</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="35C720C0-1508-0A45-C817-2C238D9864BA" name="Discografica_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<generatorID>A0DBE477-A5FD-E39E-0AD5-852996F2C413</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F00B2DDA-6668-05E7-8E04-DBA26C283189"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

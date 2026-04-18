@@ -1,0 +1,104 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8F0CB4B5-A981-8F74-B550-48357209F1C5" name="Empresa Transportista">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 17:16:47 UTC</createdTime>
+<comment><![CDATA[Se guarda  los datos oficiales de la empresa dueña de los camiones]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="RUC" id="6E00967F-806B-4814-9C13-A4B9828B37D8">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 17:16:58 UTC</createdTime>
+<comment><![CDATA[Es el número de identidad de la empresa]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="razonSocial" id="A9642C49-6362-6253-D2EC-EFA33BDCC5DB">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 17:22:58 UTC</createdTime>
+<comment><![CDATA[El nombre oficial con el que está registrada la empresa]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="C962A6A9-2003-4C52-00E7-AC6A2871086D">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 17:30:34 UTC</createdTime>
+<comment><![CDATA[Ubicación física de la oficina principal]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono" id="8127750F-2E03-01BE-8052-652F7A71784F">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 17:31:05 UTC</createdTime>
+<comment><![CDATA[Número de contacto para coordinaciones]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha" id="04C32746-C561-DBAE-9CD0-D01726F229C5">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 17:45:25 UTC</createdTime>
+<comment><![CDATA[Fecha de registro o constitución en el sistema.]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B38C2772-BCFD-95AA-0DDB-C1041E581449" name="Empresa_Transportista_PK">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 17:18:38 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6E00967F-806B-4814-9C13-A4B9828B37D8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

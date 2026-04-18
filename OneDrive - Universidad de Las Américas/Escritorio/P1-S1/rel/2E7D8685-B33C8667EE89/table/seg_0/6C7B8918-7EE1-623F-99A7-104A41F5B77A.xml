@@ -1,0 +1,216 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6C7B8918-7EE1-623F-99A7-104A41F5B77A" name="Vehiculo">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Registro centralizado de las unidades de transporte de la empres]]></comment>
+<generatorID>9694B57C-7E88-DF65-D64A-365A4E49423A</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idVehiculo" id="5132E0B3-0B0D-D3F5-C457-F3AC7B9E55E1">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Matrícula única del vehículo]]></comment>
+<generatorID>C72A980C-DB24-1F9F-5D0D-92123DD57F6E</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="placa" id="116D077B-A0CD-FFE6-94D8-6A952069574B">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Número de placa único del vehículo]]></comment>
+<generatorID>E57C2A73-6A27-5C7E-AB8A-D2940B3E07B3</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="color" id="5F3FC3F6-BC6E-4614-EEB7-43239BAFCDD0">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Color físico del automóvil]]></comment>
+<generatorID>B09737F4-AD1D-37F8-7F27-DF591840BDBD</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="marca" id="7C4AAB95-C04C-CAC4-16A7-E6CC05B0397C">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Fabricante del automóvil]]></comment>
+<generatorID>39CC9422-96B2-EE74-C460-A1DD1060116E</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="modelo" id="D6ACA47B-92DF-EFD4-9015-D904BE1DD4ED">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Nombre comercial del modelo]]></comment>
+<generatorID>00C7E993-36DA-A7F9-2228-ADC16E88BD36</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estatus" id="A81774BA-5893-73AD-232E-DA83C8BF067C">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Estado actual (Activo, Inactivo, Taller).]]></comment>
+<generatorID>4DAE899B-D8F2-01DE-0E8C-067FCBEECBD6</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<constraintName>Estados</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="Activo" description=""/>
+<valueDef value="Inactivo" description=""/>
+</listOfValues>
+<defaultValue>Activo</defaultValue>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaCompra" id="63869B28-63F8-8514-5214-206EA3B030AA">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Fecha en la que se adquirió la unidad.]]></comment>
+<generatorID>5DE6382B-BDA8-A109-F43B-135054EDEC71</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="anioFabricacion" id="5F80BF09-0F8D-7C52-F8CC-F97B52E36225">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Peso máximo permitido de carga.]]></comment>
+<generatorID>8DCAB33B-D2CD-A58E-0521-ABEB03A6D1DE</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="capacidadCarga" id="AF03849B-C746-7C14-B481-4BF5EF371C8F">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Peso máximo permitido de carga]]></comment>
+<generatorID>D266B76F-8FAD-C29C-68AB-B661F4040F03</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Empresa_Transportista_RUC" id="8F86D3E9-0B10-ABAA-6229-EA3571F613D4">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 19:07:32 UTC</createdTime>
+<comment><![CDATA[Es el número de identidad de la empresa]]></comment>
+<generatorID>B94D3A51-120C-CA1A-E24F-A87E5462A89B</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C64FD545-1C1C-ECA0-E3BD-1F40DC3688E9" referredColumn="F3F20193-59D4-99D5-06A6-14A08BA3CB55"/>
+</associations>
+</Column>
+<Column name="Empleado_idEmpleado" id="B82E9889-FD32-68EB-B65B-3E3540539DDA">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 00:05:55 UTC</createdTime>
+<comment><![CDATA[identificador único para cada Empleado]]></comment>
+<generatorID>99A2853B-79B7-EBDE-697D-8D796F741104</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A83021A8-DF18-64B9-56C7-7C4C35A75786" referredColumn="AEC909A6-5D89-59DE-8FAC-71C7F46C187E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="83DC5B21-962E-249B-5B94-136702745759" name="Vehiculo_PK">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<generatorID>EAD38839-A43C-B5D1-A23C-A82DBF9FA4EC</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5132E0B3-0B0D-D3F5-C457-F3AC7B9E55E1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="81AD8436-4DAB-48D6-2189-064A7F8CF737" name="Vehiculo__IDX">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 00:05:55 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>632D4645-3232-457F-CE1E-3719D2C27A6C</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="B82E9889-FD32-68EB-B65B-3E3540539DDA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FAC8C123-DC09-DDCF-1E20-77031720BF1C" name="Vehiculo_Empresa_Transportista_FK">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 19:07:32 UTC</createdTime>
+<generatorID>5743C312-EF60-15EF-13E7-5F9213E1D0CD</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8F86D3E9-0B10-ABAA-6229-EA3571F613D4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CDD74903-936E-BE43-C4DD-27B3E75E2824" name="Vehiculo_Empleado_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 00:05:55 UTC</createdTime>
+<generatorID>632D4645-3232-457F-CE1E-3719D2C27A6C</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B82E9889-FD32-68EB-B65B-3E3540539DDA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

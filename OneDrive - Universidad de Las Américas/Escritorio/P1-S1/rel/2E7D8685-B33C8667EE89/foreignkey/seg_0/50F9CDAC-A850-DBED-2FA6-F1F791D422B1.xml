@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="50F9CDAC-A850-DBED-2FA6-F1F791D422B1" containerWithKeyObject="89883086-E58F-EE9B-DA0B-7D5E9698504D" localFKIndex="1179EC17-8FE5-2B69-6674-F0AB6F4D9490" name="VehiculoTransporte_Vehiculo_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:19:34 UTC</createdTime>
+<generatorID>EAD38839-A43C-B5D1-A23C-A82DBF9FA4EC</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<referredTableLongName>Vehiculo</referredTableLongName>
+<arc>2F336198-6C62-7878-EF7C-806C66265D3A</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6C7B8918-7EE1-623F-99A7-104A41F5B77A</referredTableID>
+<keyObject>83DC5B21-962E-249B-5B94-136702745759</keyObject>
+<referredKeyID>83DC5B21-962E-249B-5B94-136702745759</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idVehiculo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

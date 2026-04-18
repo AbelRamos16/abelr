@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="968414A6-B9BC-0CD3-73E5-7682295830E8" name="Usuario_Album">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Album_idAlbum" id="DB32BAA5-8BAE-0DF1-AC52-CEFD79BA893F">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DBAB7571-8FF9-0CC4-DA6B-393B790B3CE6" referredColumn="5B84C48E-8181-4EC0-9980-8D95C1BE749C"/>
+</associations>
+</Column>
+<Column name="Usuario_idUusario" id="2E381318-C0F2-1740-BA7F-9372D42AD282">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3E0A7B88-B39B-A407-BF20-FD37C7D24E53" referredColumn="C7880D17-4A3C-1C8C-D302-15E7B0592330"/>
+</associations>
+</Column>
+<Column name="fechaGuradado" id="31565A4C-FD06-2452-9DD3-9D98CB2399BA">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<generatorID>1677BFA9-81CD-E18D-481B-45E77B059F88</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isRelationshipColumn>true</isRelationshipColumn>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FF9082BF-6EAE-C92C-A24F-A8CBD2A70918" name="Usuario_Album_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DB32BAA5-8BAE-0DF1-AC52-CEFD79BA893F"/>
+<colUsage columnID="2E381318-C0F2-1740-BA7F-9372D42AD282"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AAC66425-F1A1-0E12-9068-925EFF955824" name="Usuario_Album_Album_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<generatorID>D6974128-99EB-0C7D-D441-4AF461940CC6</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DB32BAA5-8BAE-0DF1-AC52-CEFD79BA893F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D37CB215-F83B-4445-2383-DDB9BBD91379" name="Usuario_Album_Usuario_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-16 22:38:01 UTC</createdTime>
+<generatorID>D6974128-99EB-0C7D-D441-4AF461940CC6</generatorID>
+<ownerDesignName>BD_Sound</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2E381318-C0F2-1740-BA7F-9372D42AD282"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

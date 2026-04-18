@@ -1,0 +1,126 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="270DAC20-AFB9-46F5-D376-80BFE411E526" name="Empleado">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 21:56:15 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<ordsAlias>table_6</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idEmpleado" id="AEC909A6-5D89-59DE-8FAC-71C7F46C187E">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 22:23:44 UTC</createdTime>
+<comment><![CDATA[identificador único para cada Empleado]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombreEmpleado" id="2AD85273-0A6E-1312-85BE-DA603D1BE787">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 22:23:44 UTC</createdTime>
+<comment><![CDATA[nombre del empleado]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="apellidoEmpleado" id="6A0FB397-475D-0792-E379-A3A852922122">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 22:23:44 UTC</createdTime>
+<comment><![CDATA[apellido del empleado]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaNacimientoEmpleado" id="2E294A38-D6E9-B04F-3CC4-B5D09391A0F9">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 22:23:44 UTC</createdTime>
+<comment><![CDATA[fecha de nacimiento del empleado]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rolEmpleado" id="A4EA2779-99FE-6960-11A1-4DC60D39D896">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:53:23 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<listOfValues>
+<valueDef value="Jefe" description=""/>
+<valueDef value="Supervisor" description=""/>
+<valueDef value="Transportista" description=""/>
+</listOfValues>
+<defaultValue>Transportista</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Empleado_idEmpleado" id="35076F6B-19FB-5C84-007C-2E1B8C3DFA28">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 00:05:55 UTC</createdTime>
+<comment><![CDATA[identificador único para cada Empleado]]></comment>
+<generatorID>5C3628D0-B040-C052-3858-D626811340E2</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E23F0EBF-E3FC-7C91-C3B8-F9A9F824459F" referredColumn="AEC909A6-5D89-59DE-8FAC-71C7F46C187E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AC9B177F-87AA-70B9-3855-856304D3800B" name="Empleado_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 22:23:44 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AEC909A6-5D89-59DE-8FAC-71C7F46C187E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E28EED85-B647-580F-AC0F-0BB8250D79AF" name="Empleado__IDX">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 00:05:55 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>1CBDF6AB-FF16-0AA0-3DE5-2F2FA920F94C</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="35076F6B-19FB-5C84-007C-2E1B8C3DFA28"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="700DF1AC-FF09-A2AD-4820-C3DFE6C99540" name="Empleado_Empleado_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 00:05:55 UTC</createdTime>
+<generatorID>1CBDF6AB-FF16-0AA0-3DE5-2F2FA920F94C</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="35076F6B-19FB-5C84-007C-2E1B8C3DFA28"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

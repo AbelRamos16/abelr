@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Empleado Empleado FK" directorySegmentName="seg_0" id="1CBDF6AB-FF16-0AA0-3DE5-2F2FA920F94C">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:59:55 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<targetPk>BE4A464D-792F-4D46-DB9E-46DB5AB5DE97</targetPk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>96465F39-CC18-BFB2-D027-4E8F8D878442</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>96465F39-CC18-BFB2-D027-4E8F8D878442</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

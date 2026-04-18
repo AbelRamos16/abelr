@@ -58,20 +58,6 @@
 <dataTypeSize>50 CHAR</dataTypeSize>
 <ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="publica" id="14756643-F401-5FF8-097A-120CE323D5A1">
-<createdBy>abelr</createdBy>
-<createdTime>2026-04-08 22:06:59 UTC</createdTime>
-<comment><![CDATA[Indica si la playlist es pública. Si es verdadero, la playlist es pública.]]></comment>
-<ownerDesignName>BD_Sound</ownerDesignName>
-<engineerTo>
-<item key="C1C698F2-08CF-4C0C-5806-7C8DC6FB7304" value="true"/>
-</engineerTo>
-<nullsAllowed>true</nullsAllowed>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT006</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="idUusario" id="02E9F3C1-289C-E34C-3628-EF952763FF7C">
 <createdBy>abelr</createdBy>
 <createdTime>2026-04-08 22:19:41 UTC</createdTime>

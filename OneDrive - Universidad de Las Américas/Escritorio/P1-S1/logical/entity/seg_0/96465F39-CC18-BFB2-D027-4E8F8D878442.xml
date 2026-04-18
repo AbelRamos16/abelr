@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="96465F39-CC18-BFB2-D027-4E8F8D878442" name="Empleado">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:57:28 UTC</createdTime>
+<generatorID>270DAC20-AFB9-46F5-D376-80BFE411E526</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idEmpleado" id="691211F1-3056-3332-9AFC-56229D3C2AAB">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:57:28 UTC</createdTime>
+<comment><![CDATA[identificador único para cada Empleado]]></comment>
+<generatorID>AEC909A6-5D89-59DE-8FAC-71C7F46C187E</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombreEmpleado" id="1189F006-4F9C-9103-FC75-31038D0F713A">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:57:28 UTC</createdTime>
+<comment><![CDATA[nombre del empleado]]></comment>
+<generatorID>2AD85273-0A6E-1312-85BE-DA603D1BE787</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="apellidoEmpleado" id="19B1586F-5E83-8C92-73DA-65CE2030939D">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:57:28 UTC</createdTime>
+<comment><![CDATA[apellido del empleado]]></comment>
+<generatorID>6A0FB397-475D-0792-E379-A3A852922122</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fechaNacimientoEmpleado" id="F3D42A2B-B0C3-F4F0-46F7-AFAB1606417B">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:57:28 UTC</createdTime>
+<comment><![CDATA[fecha de nacimiento del empleado]]></comment>
+<generatorID>2E294A38-D6E9-B04F-3CC4-B5D09391A0F9</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rolEmpleado" id="16EDA9A5-28FA-FAE3-990F-5F9DD5506684">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:57:28 UTC</createdTime>
+<generatorID>A4EA2779-99FE-6960-11A1-4DC60D39D896</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Empleado idEmpleado" id="5C3628D0-B040-C052-3858-D626811340E2">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:59:55 UTC</createdTime>
+<comment><![CDATA[identificador único para cada Empleado]]></comment>
+<generatorID>1CBDF6AB-FF16-0AA0-3DE5-2F2FA920F94C</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<referedAttribute>691211F1-3056-3332-9AFC-56229D3C2AAB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BE4A464D-792F-4D46-DB9E-46DB5AB5DE97" name="Empleado PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-01 23:57:28 UTC</createdTime>
+<generatorID>AC9B177F-87AA-70B9-3855-856304D3800B</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>691211F1-3056-3332-9AFC-56229D3C2AAB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BD6ACD9D-5E55-8C5B-9DDF-44A49BCA8807" name="Contener">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BD6ACD9D-5E55-8C5B-9DDF-44A49BCA8807" name="Cancion_Playlist">
 <createdBy>abelr</createdBy>
 <createdTime>2026-04-08 22:20:39 UTC</createdTime>
 <ownerDesignName>BD_Sound</ownerDesignName>

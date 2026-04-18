@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A335CB84-4023-EFB4-FB1B-252E5042D536" name="Empresa_Transportista">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Se guarda  los datos oficiales de la empresa dueña de los camiones]]></comment>
+<generatorID>8F0CB4B5-A981-8F74-B550-48357209F1C5</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="RUC" id="F3F20193-59D4-99D5-06A6-14A08BA3CB55">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Es el número de identidad de la empresa]]></comment>
+<generatorID>6E00967F-806B-4814-9C13-A4B9828B37D8</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="razonSocial" id="7640A732-7B41-F3A7-6154-7A8FE6269C3A">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[El nombre oficial con el que está registrada la empresa]]></comment>
+<generatorID>A9642C49-6362-6253-D2EC-EFA33BDCC5DB</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="5EBC3D07-8AB8-CEDC-103D-310E1B4D90C2">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Ubicación física de la oficina principal]]></comment>
+<generatorID>C962A6A9-2003-4C52-00E7-AC6A2871086D</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="A3F385C2-B6E7-569D-D093-0F1B8612CCD2">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Número de contacto para coordinaciones]]></comment>
+<generatorID>8127750F-2E03-01BE-8052-652F7A71784F</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha" id="800D4ED5-96BB-0CAF-934E-41D6EAB236F5">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<comment><![CDATA[Fecha de registro o constitución en el sistema.]]></comment>
+<generatorID>04C32746-C561-DBAE-9CD0-D01726F229C5</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="092F7246-3A90-78A8-798A-0AC529DF8D4C" name="Empresa_Transportista_PK">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:20:41 UTC</createdTime>
+<generatorID>B38C2772-BCFD-95AA-0DDB-C1041E581449</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F3F20193-59D4-99D5-06A6-14A08BA3CB55"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D3DD7255-7CB8-BE5D-DFE5-11B60B8F839E" name="CamionCarga">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:15:31 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<ordsAlias>table_8</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="capacidadCarga" id="3F5DD0C4-4D2E-9416-1B0E-D8114D2018B8">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:18:52 UTC</createdTime>
+<comment><![CDATA[indica la capacidad máxima de carga del vehículo]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT021</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Vehiculo_idVehiculo" id="C5CF8F3E-9F36-F5D3-9359-A4984F4E6334">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:19:39 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="509A3F32-5D6F-86DD-4B3F-DC52C3F7064E" referredColumn="5132E0B3-0B0D-D3F5-C457-F3AC7B9E55E1"/>
+</associations>
+</Column>
+<Column name="idVehiculo" id="D0B3F843-192A-947B-7774-44C2F853B0C7">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:25:27 UTC</createdTime>
+<comment><![CDATA[Matrícula única del vehículo]]></comment>
+<generatorID>77964CE6-1C69-4008-C147-0F3A03A5AB96</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B7F41EC1-164D-114D-1634-5961D77AA872" name="CamionCarga_PK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:25:27 UTC</createdTime>
+<generatorID>0347E82E-C51A-1DED-209D-EECAE86A8FD7</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="63779BF7-74FB-D5CE-7DBE-98D06A6E4F52" name="CamionCarga__IDX">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:25:27 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>45C413B4-5D3F-4D9E-AC04-4962A2F9FE6B</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="C5CF8F3E-9F36-F5D3-9359-A4984F4E6334"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9FEB4408-AC87-684F-E92A-D650F7A157AD" name="CamionCarga_Vehiculo_FK">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:19:39 UTC</createdTime>
+<generatorID>EAD38839-A43C-B5D1-A23C-A82DBF9FA4EC</generatorID>
+<ownerDesignName>P1-S1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C5CF8F3E-9F36-F5D3-9359-A4984F4E6334"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="42E6A09C-62B5-0B69-473A-DD5B98EFDA36" name="GPS">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:06:44 UTC</createdTime>
+<comment><![CDATA[Esta tabla registra los dispositivos de hardware encargados del rastreo satelital.]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="IMEI" id="53FD484B-B518-D79C-D700-856CC73F76A7">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:09:43 UTC</createdTime>
+<comment><![CDATA[Código internacional de 15 dígitos que identifica de forma única al hardware GPS]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="celular" id="3A3B892E-4BAC-99F5-14D7-81B662BE0360">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:10:41 UTC</createdTime>
+<comment><![CDATA[Número de la línea telefónica asociada a la tarjeta SIM del equipo.]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="SIM" id="FC5C1D11-9CC4-C7D7-2414-41A8CFD5DA17">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:11:36 UTC</createdTime>
+<comment><![CDATA[Identificador único de la tarjeta inteligente  insertada en el dispositivo.]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fabricante" id="ED243599-91BC-0344-0FAA-9F2A388D03B2">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:12:45 UTC</createdTime>
+<comment><![CDATA[Nombre de la empresa o marca que manufacturó el dispositivo de rastreo.]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="modelo" id="8ADD73F2-A774-06C4-5EAF-6F9D6831DE75">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:13:26 UTC</createdTime>
+<comment><![CDATA[Denominación comercial o versión técnica del modelo de equipo GPS.]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="protocolo" id="91203A67-828A-0F7E-9151-2ECE67FADDD7">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:13:46 UTC</createdTime>
+<comment><![CDATA[Estándar de comunicación utilizado para el envío de tramas de datos]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estatus" id="572CB155-FD10-BDC7-7FB0-086AA67B1946">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:14:30 UTC</createdTime>
+<comment><![CDATA[Estado actual del hardware]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fechaCompra" id="B2BA73CE-7207-46C9-C9BB-97AB5CEBE89A">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:15:00 UTC</createdTime>
+<comment><![CDATA[Fecha calendario en la que el dispositivo fue adquirido e ingresado al inventario.]]></comment>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BE21FC86-8950-0363-109B-368B8F07AD20" name="GPS PK">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 18:09:56 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>53FD484B-B518-D79C-D700-856CC73F76A7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

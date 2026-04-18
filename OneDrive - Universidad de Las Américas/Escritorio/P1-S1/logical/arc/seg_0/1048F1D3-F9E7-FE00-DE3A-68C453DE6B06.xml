@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="1048F1D3-F9E7-FE00-DE3A-68C453DE6B06" name="FKArc_1">
+<createdBy>abelr</createdBy>
+<createdTime>2026-04-02 01:22:04 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<entity>9694B57C-7E88-DF65-D64A-365A4E49423A</entity>
+<relations>
+<relationID>45C413B4-5D3F-4D9E-AC04-4962A2F9FE6B</relationID>
+<relationID>19CC4DC1-DAEC-2B62-050D-FF8980AE89A9</relationID>
+</relations>
+</Arc>

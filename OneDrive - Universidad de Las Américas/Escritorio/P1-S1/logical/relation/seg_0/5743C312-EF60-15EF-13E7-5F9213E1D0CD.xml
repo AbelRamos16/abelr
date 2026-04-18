@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Vehiculo Empresa Transportista FK" directorySegmentName="seg_0" id="5743C312-EF60-15EF-13E7-5F9213E1D0CD">
+<createdBy>sthef_pawf42b</createdBy>
+<createdTime>2026-04-01 19:04:19 UTC</createdTime>
+<ownerDesignName>P1-S1</ownerDesignName>
+<engineerTo>
+<item key="2E7D8685-F970-9C93-9416-B33C8667EE89" value="true"/>
+</engineerTo>
+<sourcePk>B38C2772-BCFD-95AA-0DDB-C1041E581449</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>8F0CB4B5-A981-8F74-B550-48357209F1C5</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>9694B57C-7E88-DF65-D64A-365A4E49423A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
